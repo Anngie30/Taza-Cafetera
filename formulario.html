@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taza Cafetera | Evaluación</title>
+
+  <link rel="icon" href="images/icono.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+      <!-- ENCABEZADO -->
+    <header class="hero" style="background: url('images/banner-2.png') center/cover no-repeat;">
+        <nav class="navbar">
+            <ul class="menu nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="proceso.html">Proceso</a></li>
+                <li><a href="caracteristicas.html">Características</a></li>
+                <li><a href="mapa.html">Mapa</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link-dropdown">Actividades ▼</a>
+                    <ul class="dropdown-submenu">
+                        <li><a href="actividades.html">Lista de Actividades</a></li>
+                        <li><a href="mapa-tesoro.html">Reto: Mapa del Tesoro</a></li>
+                        <li><a href="cata-cafetera.html">Simulador de Cata</a></li>
+                        <li><a href="formulario.html">Formulario: Taza Cafetera</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+  <!-- Contenido principal -->
+  <main class="contenedor-principal my-5">
+
+    <div class="container bg-white p-5 rounded-4 shadow-sm mb-5" style="max-width: 900px; border: 1px solid rgba(160, 119, 86, 0.16);">
+      
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <span class="subtitulo" style="color: #6F1D1B; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Evaluación</span>
+          <h2 class="display-4 mt-2" style="color: #4A1513; font-weight: 800; font-family: 'Playfair Display', serif;">Taza Cafetera</h2>
+          <p class="lead text-muted mx-auto mt-3" style="max-width: 700px;">Demuestra todo lo que has aprendido sobre la cultura y el proceso del café en el Eje Cafetero y la ciudad de Pereira.</p>
+        </div>
+      </div>
+
+      <hr class="mb-5" style="border-color: #e0e0e0;">
+
+      <form id="evaluationForm">
+        
+        <div class="p-4 mb-4 rounded-4" style="background: #FBEED7;">
+          <h5 class="fw-bold mb-3" style="color: #6F1D1B;">1. ¿Qué es el Taza Cafetera?</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q1" value="3" id="q1a">
+            <label class="form-check-label" for="q1a">Una propuesta de software educativo enfocada en el turismo del Eje Cafetero.</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q1" value="0" id="q1b">
+            <label class="form-check-label" for="q1b">Un código secreto usado en la época colonial para el contrabando de café.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="q1" value="0" id="q1c">
+            <label class="form-check-label" for="q1c">Un tipo de café especial patentado.</label>
+          </div>
+        </div>
+
+        <div class="p-4 mb-4 rounded-4" style="background: #FBEED7;">
+          <h5 class="fw-bold mb-3" style="color: #6F1D1B;">2. ¿Cuál es la historia principal de Pereira relacionada con el café?</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q2" value="0" id="q2a">
+            <label class="form-check-label" for="q2a">Fue fundada estrictamente como una ciudad de comercio sin tierras de siembra.</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q2" value="3" id="q2b">
+            <label class="form-check-label" for="q2b">Se desarrolló como factor central del Eje Cafetero gracias a montañas volcánicas y cultura antioqueña.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="q2" value="0" id="q2c">
+            <label class="form-check-label" for="q2c">Es mundialmente conocida por su producción masiva de azúcar y caña.</label>
+          </div>
+        </div>
+
+        <div class="p-4 mb-4 rounded-4" style="background: #FBEED7;">
+          <h5 class="fw-bold mb-3" style="color: #6F1D1B;">3. ¿Qué destinos turísticos destacan en Pereira?</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q3" value="3" id="q3a">
+            <label class="form-check-label" for="q3a">Plaza de Bolívar, Parque El Lago y Bioparque Ukumarí.</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q3" value="0" id="q3b">
+            <label class="form-check-label" for="q3b">Playas exóticas y resorts costeros.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="q3" value="0" id="q3c">
+            <label class="form-check-label" for="q3c">Escalada libre en glaciares nevados.</label>
+          </div>
+        </div>
+
+        <div class="p-4 mb-4 rounded-4" style="background: #FBEED7;">
+          <h5 class="fw-bold mb-3" style="color: #6F1D1B;">4. ¿Cuál es un plato típico representativo de la región?</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q4" value="0" id="q4a">
+            <label class="form-check-label" for="q4a">Tacos al pastor y sushi local.</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q4" value="3" id="q4b">
+            <label class="form-check-label" for="q4b">Bandeja paisa, arepa y mazamorra.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="q4" value="0" id="q4c">
+            <label class="form-check-label" for="q4c">La pizza napolitana y pastas.</label>
+          </div>
+        </div>
+
+        <div class="p-4 mb-4 rounded-4" style="background: #FBEED7;">
+          <h5 class="fw-bold mb-3" style="color: #6F1D1B;">5. ¿Qué representa el mapa del Eje Cafetero en nuestro recurso?</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q5" value="3" id="q5a">
+            <label class="form-check-label" for="q5a">Las rutas paisajísticas e históricas clave de la región, destacando a Pereira, Salento y Santa Rosa.</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q5" value="0" id="q5b">
+            <label class="form-check-label" for="q5b">Solamente muestra las empresas tostadoras comerciales grandes.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="q5" value="0" id="q5c">
+            <label class="form-check-label" for="q5c">Es un sistema de rutas de transporte intermunicipal.</label>
+          </div>
+        </div>
+
+        <div class="p-4 mb-5 rounded-4" style="background: #FBEED7;">
+          <h5 class="fw-bold mb-3" style="color: #6F1D1B;">6. ¿Cuál es un dato clave sobre la relevancia cafetera del país?</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q6" value="0" id="q6a">
+            <label class="form-check-label" for="q6a">Todo el café siempre se exportaba a Europa y no se consumía internamente sino hasta el año 2000.</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="q6" value="3" id="q6b">
+            <label class="form-check-label" for="q6b">Colombia es históricamente reconocida como potencia y productora de uno de los mejores cafés de mundo por su calidad suave.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="q6" value="0" id="q6c">
+            <label class="form-check-label" for="q6c">El cafeto no se da en el Eje porque la altitud es incorrecta.</label>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <button type="button" class="btn btn-principal" style="padding: 15px 40px; font-size: 1.1rem; border: none; background-color: #6F1D1B; color: white;" onclick="calcularResultado()">Enviar Respuestas</button>
+        </div>
+
+        <div id="result" class="mt-4 text-center fs-5 fw-bold" style="color: #4A1513;"></div>
+
+      </form>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 - Taza Cafetera | Historia, cultura y aprendizaje del café</p>
+  </footer>
+
+  <script src="js/calcularResultado.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/navbar.js"></script>
+</body>
+
+</html>

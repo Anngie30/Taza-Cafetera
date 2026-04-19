@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taza Cafetera - Proceso</title>
+  <link rel="icon" href="images/icono.png" type="image/png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+      <!-- ENCABEZADO -->
+    <header class="hero" style="background: url('images/banner-2.png') center/cover no-repeat;">
+        <nav class="navbar">
+            <ul class="menu nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="proceso.html">Proceso</a></li>
+                <li><a href="caracteristicas.html">Características</a></li>
+                <li><a href="mapa.html">Mapa</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link-dropdown">Actividades ▼</a>
+                    <ul class="dropdown-submenu">
+                        <li><a href="actividades.html">Lista de Actividades</a></li>
+                        <li><a href="mapa-tesoro.html">Reto: Mapa del Tesoro</a></li>
+                        <li><a href="cata-cafetera.html">Simulador de Cata</a></li>
+                        <li><a href="formulario.html">Formulario: Taza Cafetera</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+  <!-- CONTENIDO -->
+  <main class="contenedor-principal">
+    <!-- PROCESO DEL CAFÉ -->
+    <section class="seccion-doble invertida historia-cafe-section" id="proceso-cafe">
+      <div class="bloque-imagen">
+        <img src="images/grano-cafe.jpg" alt="Proceso del café en el Eje Cafetero">
+      </div>
+
+      <div class="bloque-texto">
+        <p class="subtitulo">Proceso educativo</p>
+        <h1>Del grano a la taza</h1>
+        <p>
+          El café pasa por varias etapas antes de llegar a la bebida que conocemos. Todo comienza con la siembra
+          y el cuidado de la planta, continúa con la recolección de los frutos maduros y sigue con procesos como
+          el despulpado, el lavado, el secado, la trilla y el tostado.
+        </p>
+        <p>
+          Cada una de estas fases requiere tiempo, conocimiento y dedicación. Por eso, detrás de una taza de café
+          hay mucho más que una bebida: hay trabajo campesino, experiencia, tradición y esfuerzo familiar.
+        </p>
+        <p>
+          Comprender este proceso ayuda a valorar más el café y a reconocer su importancia dentro del Eje Cafetero,
+          no solo como producto económico, sino también como parte de una herencia cultural que sigue viva.
+        </p>
+      </div>
+    </section>
+
+    <section class="proceso-cafe" id="proceso-cafe">
+      <div class="encabezado-seccion">
+        <p class="subtitulo">Aprendizaje</p>
+        <h2>Proceso del café paso a paso</h2>
+        <p class="descripcion-seccion">
+          Desde la siembra hasta la taza, el café pasa por varias etapas que reflejan trabajo, cultura y tradición.
+        </p>
+      </div>
+
+      <div class="slider-proceso">
+        <button class="btn-slider prev" onclick="moverSlide(-1)">&#10094;</button>
+
+        <div class="slider-viewport">
+          <div class="slider-track" id="sliderTrack">
+
+            <article class="slide-proceso">
+              <div class="slide-imagen">
+                <img src="images/siembra.png" alt="Siembra del café">
+                <span class="card-tag">Inicio</span>
+              </div>
+              <div class="slide-texto">
+                <h3>1. Germinación y Siembra</h3>
+                <p>
+                  El nacimiento del café comienza en el "germinador", donde las semillas seleccionadas (chapolas) se siembran en camas de arena lavada. Tras aproximadamente dos meses y al brotar sus primeras hojas, se trasladan al "almácigo" o vivero. Aquí, bajo sombra controlada y en bolsas con tierra rica en nutrientes, la planta crece fuerte durante unos seis meses antes de ser trasplantada definitivamente al campo.
+                </p>
+              </div>
+            </article>
+
+            <article class="slide-proceso">
+              <div class="slide-imagen">
+                <img src="images/cultivo.png" alt="Cultivo del café">
+                <span class="card-tag">Crecimiento</span>
+              </div>
+              <div class="slide-texto">
+                <h3>2. Cultivo y Floración</h3>
+                <p>
+                  Ya en el campo, el joven cafeto tardará entre 18 y 24 meses en dar su primera floración, generalmente impulsada por las lluvias tras un periodo seco. Esta hermosa etapa cubre las plantaciones de flores blancas parecidas al jazmín. Meses después, estas flores dan paso a la formación del fruto, conocido como la "cereza de café". Un buen manejo agronómico es clave en este periodo.
+                </p>
+              </div>
+            </article>
+
+            <article class="slide-proceso">
+              <div class="slide-imagen">
+                <img src="images/recoleccion.png" alt="Recolección de café">
+                <span class="card-tag">Trabajo</span>
+              </div>
+              <div class="slide-texto">
+                <h3>3. Recolección Selectiva</h3>
+                <p>
+                  A diferencia de otros lugares donde se usan máquinas, en Colombia se practica una recolección manual y selectiva. Los recolectores, o "chapoleras", recorren las laderas escogiendo únicamente las cerezas que han alcanzado un punto de maduración óptimo (de color rojo oscuro o amarillo intenso), dejando los frutos verdes para futuras pasadas. Este cuidado extremo previene sabores astringentes en la taza.
+                </p>
+              </div>
+            </article>
+
+            <article class="slide-proceso">
+              <div class="slide-imagen">
+                <img src="images/procesamiento.png" alt="Proceso del café">
+                <span class="card-tag">Transformación</span>
+              </div>
+              <div class="slide-texto">
+                <h3>4. Beneficio (Procesamiento)</h3>
+                <p>
+                  El mismo día de la recolección, las cerezas llegan al "beneficiadero", una instalación de la finca donde pasan a la máquina despulpadora que les quita la cáscara. Luego, los granos cubiertos de mucílago (una capa mielosa) se dejan en tanques de fermentación entre 12 y 24 horas hasta que esta capa se suelta. Finalmente se lavan con agua limpia y se secan, ya sea al sol en parabólicas o en silos mecánicos, hasta alcanzar un 11% o 12% de humedad. Ahora se conoce como "Café Pergamino".
+                </p>
+              </div>
+            </article>
+
+            <article class="slide-proceso">
+              <div class="slide-imagen">
+                <img src="images/tostado.png" alt="Tostado del café">
+                <span class="card-tag">Sabor</span>
+              </div>
+              <div class="slide-texto">
+                <h3>5. Trilla y Tostado</h3>
+                <p>
+                  El grano seco se somete a la trilla, que elimina la cáscara (pergamino) revelando el "Café Verde" o almendra. De ahí, pasa a la tostadora donde temperaturas superiores a los 200°C desencadenan complejas reacciones químicas (reacción de Maillard). El grano cambia de verde a marrón, perdiendo humedad y expandiéndose, mientras los aceites esenciales y los más de mil aromas del café despiertan.
+                </p>
+              </div>
+            </article>
+
+            <article class="slide-proceso">
+              <div class="slide-imagen">
+                <img src="images/consumo.png" alt="Taza de café">
+                <span class="card-tag">Final</span>
+              </div>
+              <div class="slide-texto">
+                <h3>6. Molienda y Consumo</h3>
+                <p>
+                  El paso final antes de la taza es la molienda, ajustada en grosor dependiendo del método de extracción (gruesa para prensa francesa, fina para espresso). Al entrar en contacto con el agua caliente, ocurre la extracción donde todos los compuestos solubles del tostado pasan a la bebida. Es la conclusión mágica de un viaje riguroso que une la tierra, la ciencia y la pasión humana.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <button class="btn-slider next" onclick="moverSlide(1)">&#10095;</button>
+      </div>
+
+      <div class="indicadores-proceso" id="indicadoresProceso">
+        <span class="dot activo" onclick="irSlide(0)"></span>
+        <span class="dot" onclick="irSlide(1)"></span>
+        <span class="dot" onclick="irSlide(2)"></span>
+        <span class="dot" onclick="irSlide(3)"></span>
+        <span class="dot" onclick="irSlide(4)"></span>
+        <span class="dot" onclick="irSlide(5)"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Taza Cafetera | Historia, cultura y aprendizaje del café</p>
+  </footer>
+
+  <script src="js/proceso.js"></script>
+  <script src="js/navbar.js"></script>
+</body>
+
+</html>

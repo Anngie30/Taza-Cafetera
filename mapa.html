@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taza Cafetera | Mapa</title>
+  <link rel="icon" href="images/icono.png" type="image/png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+      <!-- ENCABEZADO -->
+    <header class="hero" style="background: url('images/banner-2.png') center/cover no-repeat;">
+        <nav class="navbar">
+            <ul class="menu nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="proceso.html">Proceso</a></li>
+                <li><a href="caracteristicas.html">Características</a></li>
+                <li><a href="mapa.html">Mapa</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link-dropdown">Actividades ▼</a>
+                    <ul class="dropdown-submenu">
+                        <li><a href="actividades.html">Lista de Actividades</a></li>
+                        <li><a href="mapa-tesoro.html">Reto: Mapa del Tesoro</a></li>
+                        <li><a href="cata-cafetera.html">Simulador de Cata</a></li>
+                        <li><a href="formulario.html">Formulario: Taza Cafetera</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+  <!-- CONTENIDO -->
+  <main class="contenedor-principal">
+    <!-- MAPA -->
+    <section class="seccion-mapa" id="mapa-section">
+      <div class="encabezado-seccion">
+        <p class="subtitulo">Exploración interactiva</p>
+        <h1>Lugares relacionados con la cultura cafetera</h1>
+        <p class="descripcion-seccion">
+          Este recurso representa visualmente las **rutas paisajísticas e históricas clave de la región**, destacando destinos imprescindibles en la identidad de Pereira, Salento y Santa Rosa de Cabal. Haz clic en cada marcador para entender la relación de estos lugares con el café.
+        </p>
+        <p class="descripcion-seccion text-muted mx-auto" style="max-width: 800px; font-size: 0.95rem; margin-top: 15px;">
+          <strong>Turismo en Pereira:</strong> No olvides explorar puntos icónicos de nuestra ciudad como la <em>Plaza de Bolívar, el Parque El Lago y el Bioparque Ukumarí</em>, que combinan historia y naturaleza.<br>
+          <strong>Nuestra Gastronomía:</strong> Un buen café suele acompañarse de nuestra identidad culinaria, cuyos platos más representativos invitan a degustar la tradicional <em>Bandeja paisa, la arepa y la mazamorra</em>.
+        </p>
+      </div>
+
+      <div class="mapa-video-grid">
+          <div id="map"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Taza Cafetera | Historia, cultura y aprendizaje del café</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="js/mapa.js"></script>
+  <script src="js/navbar.js"></script>
+</body>
+
+</html>
